@@ -4,10 +4,10 @@
   "displayName": "PostCat API client",
   "icon": "icons/images/icon.png",
   "description": "Lightweight Postman alternative for VS Code",
-  "version": "4.1.0",
+  "version": "4.2.0",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/dennismutuku2005/postcat-client/issues"
+    "url": "https://github.com/dennismutuku2024/postcat-client/issues"
   },
   "author": {
     "name": "DENNIS MUUO",
@@ -15,7 +15,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/dennismutuku2005/postcat-client"
+    "url": "https://github.com/dennismutuku2024/postcat-client"
   },
   "engines": {
     "vscode": "^1.68.0"
